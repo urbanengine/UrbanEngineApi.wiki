@@ -10,6 +10,7 @@ This page outlines some links and information to keep in mind when developing in
 # Application Insights 
 - Application Insights is setup in the source code to help "monitor the web application for availability, performance, and usage."
 - In the **appsettings.json** file an entry exists for **ApplicationInsights** where an `InstrumentationKey` must be specified in order to log any telemetry to AppInsights for the application  
+- Refer to documentation at [Application Insights for ASP.NET Core](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-asp-net-core)
 
 # Logging 
 - The logging API supported by ASP.NET Core is a built in provider that works with a variety of logging providers. 
