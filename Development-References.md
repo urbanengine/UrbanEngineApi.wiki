@@ -1,6 +1,11 @@
 # References
 This page outlines some links and information to keep in mind when developing in the Urban Engine API 
 
+# Azure Postgre SQL 
+- [Azure Database for PostgreSQL](https://azure.microsoft.com/en-us/services/postgresql/)
+- Refer to documentation at [Azure Database for PostgreSQL Documentation](https://docs.microsoft.com/en-us/azure/postgresql/)
+- More details to be added once setup for project
+
 # API Versioning
 - the Web API services take advantage of API versioning via ASP.NET API Versioning
 - this allows multiple versions of endpoints to be supported without breaking the API for consumers 
