@@ -7,5 +7,6 @@ This page outlines some links and information to keep in mind when developing in
 
 # Logging 
 - The logging API supported by ASP.NET Core is a built in provider that works with a variety of logging providers. 
-- Currently only Console and Debug are setup in the source code but additonal providers may be added at a later time 
+- Currently only `Console` and `Debug` are setup in the source code but additonal providers may be added at a later time 
 - Refer to documentation at [Logging in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-2.1) for examples and details 
+- The `Logging` section of the **appsettings.json** file controls various logging related settings 
