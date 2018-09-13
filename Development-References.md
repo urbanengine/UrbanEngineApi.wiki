@@ -1,6 +1,12 @@
 # References
 This page outlines some links and information to keep in mind when developing in the Urban Engine API 
 
+# API Versioning
+- the Web API services take advantage of API versioning via ASP.NET API Versioning
+- this allows multiple versions of endpoints to be supported without breaking the API for consumers 
+- reference the GitHub repo at [ASP.NET API Versioning](https://github.com/Microsoft/aspnet-api-versioning)
+- example on the wiki followed to integrate with Swagger 
+
 # Application Insights 
 - Application Insights is setup in the source code to help "monitor the web application for availability, performance, and usage."
 - In the **appsettings.json** file an entry exists for **ApplicationInsights** where an `InstrumentationKey` must be specified in order to log any telemetry to AppInsights for the application  
