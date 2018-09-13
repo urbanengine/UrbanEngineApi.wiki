@@ -10,3 +10,9 @@ This page outlines some links and information to keep in mind when developing in
 - Currently only `Console` and `Debug` are setup in the source code but additonal providers may be added at a later time 
 - Refer to documentation at [Logging in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-2.1) for examples and details 
 - The `Logging` section of the **appsettings.json** file controls various logging related settings 
+
+# Swashbuckle/Swagger 
+- Swagger is used for generating API documentation about the Web API services 
+- Refer to documentation at [Get started with Swashbuckle and ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-2.1&tabs=visual-studio%2Cvisual-studio-xml) on details for how this works
+- Add XML documentation to any class, and class members (methods, properties, etc) to see this in the swagger generated documentation
+- Swagger gives the ability to call an API endpoint directly from the swagger doc 
